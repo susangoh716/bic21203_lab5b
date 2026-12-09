@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS Lab_5b
+    CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+USE Lab_5b;
+
+CREATE TABLE IF NOT EXISTS users (
+    matric VARCHAR(10) PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    role VARCHAR(10) NOT NULL
+);
